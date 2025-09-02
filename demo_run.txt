@@ -1,0 +1,5 @@
+=== VULN_SCANNER DEMO RUN ===
+
+This file shows an example run of the vuln_scanner project on Windows 11.
+
+See screenshots in assets/screenshots/ for visuals.
